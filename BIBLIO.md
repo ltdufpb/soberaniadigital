@@ -2,7 +2,9 @@
 
 ## Livros
 
-BARBOSA, Alexandre Costa; BOAVA, Alexandre Zago; FORONI, Deborah; SIMEONE, Gabriel; TAFARELLO, Rafael; RAMOS, Renato (Orgs). Tecnologia sem-teto: por territórios digitais soberanos. São Paulo: Editora Dandara, 2025
+LISBOA, Flávio Gomes da Silva. Ascensão e queda do software livre no Estado brasileiro: a saga de uma tecnoutopia estatal. Joinville: Editora do Autor, 2024. https://clubedeautores.com.br/livro/ascensao-e-queda-do-software-livre-no-estado-brasileiro
+
+BARBOSA, Alexandre Costa; BOAVA, Alexandre Zago; FORONI, Deborah; SIMEONE, Gabriel; TAFARELLO, Rafael; RAMOS, Renato (Orgs). Tecnologia sem-teto: por territórios digitais soberanos. São Paulo: Editora Dandara, 2025.
 
 ## Artigos Científicos
 
